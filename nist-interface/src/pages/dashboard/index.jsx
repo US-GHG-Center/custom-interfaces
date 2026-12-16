@@ -5,6 +5,7 @@ import DragHandleIcon from "@mui/icons-material/DragHandle";
 import { Title } from "../../components/title";
 import { SelectGHG } from "../../components/dropdown";
 import "./index.css";
+import logo from "data-url:../../nist.png";
 import MapBoxViewerWrapper from "../../components/mapboxViewer";
 import ConcentrationChartWrapper from "../../components/chart";
 
@@ -21,7 +22,6 @@ export function Dashboard({
   stationMetadata,
 }) {
   const [displayChart, setDisplayChart] = useState(false);
-  const logo = new URL("../../nist.png", import.meta.url);
   useEffect(() => {
     if (selectedStationId) {
       setDisplayChart(true);
