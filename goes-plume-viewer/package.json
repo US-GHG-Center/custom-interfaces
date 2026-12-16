@@ -46,6 +46,9 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
+  "@parcel/resolver-default": {
+    "packageExports": true
+  },
   "scripts": {
     "build": "dotenv -- node ./run-parcel.js build build",
     "serve": "dotenv -- node ./run-parcel.js serve",
@@ -72,7 +75,8 @@
     ]
   },
   "resolutions": {
-    "styled-components": "^5"
+    "styled-components": "^5",
+    "@lezer/lr": "1.4.13"
   },
   "devDependencies": {
     "@mui/material": "^6.1.6",
