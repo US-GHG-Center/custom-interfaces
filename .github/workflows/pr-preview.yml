@@ -147,7 +147,7 @@ jobs:
               echo REACT_APP_CLOUD_BROWSE_URL="${{ vars.REACT_APP_CLOUD_BROWSE_URL }}" >> ./goes-plume-viewer/.env
               cd ./goes-plume-viewer
               set -a; source .env; set +a
-              yarn
+              yarn install --frozen-lockfile
               CI=false yarn build
               cd ..
               aws s3 sync goes-plume-viewer/build s3://${{ env.S3_BUCKET }}${PUBLIC_URL}
