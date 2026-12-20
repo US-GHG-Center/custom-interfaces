@@ -65,15 +65,12 @@
     "react-dom": "^18.2.0",
     "typescript": "^4.4.2"
   },
-  "@parcel/resolver-default": {
-    "packageExports": true
-  },
   "scripts": {
     "build": "dotenv -- node ./run-parcel.js build build",
     "serve": "dotenv -- node ./run-parcel.js serve",
     "start": "parcel",
     "build-lib": "parcel build ./src/lib/index.ts --dist-dir dist",
-    "clean": "rm -rf node_modules dist  build yarn.lock .parcel-cache && yarn cache clean"
+    "clean": "rm -rf node_modules dist  build .parcel-cache && yarn cache clean"
   },
   "eslintConfig": {
     "extends": [

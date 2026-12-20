@@ -23,6 +23,5 @@ yarn-error.log*
 dist/
 .parcel-*
 .env
-yarn.lock
 
 # environment variables
