@@ -7,6 +7,5 @@ build/
 dist/
 build/
 .env
-yarn.lock
 .parcel-*
 

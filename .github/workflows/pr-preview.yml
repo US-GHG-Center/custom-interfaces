@@ -130,7 +130,7 @@ jobs:
 
               cd ./nist-interface
               set -a; source .env; set +a
-              yarn
+              yarn install --frozen-lockfile
               yarn build
               cd ..
               aws s3 sync nist-interface/build s3://${{ env.S3_BUCKET }}${PUBLIC_URL}
