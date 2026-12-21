@@ -82,7 +82,7 @@ jobs:
           REACT_APP_GRAPES_DATASET_PAGE_URL: ${{ vars.REACT_APP_GRAPES_DATASET_PAGE_URL }}
           REACT_APP_VULCAN_DATASET_PAGE_URL: ${{ vars.REACT_APP_VULCAN_DATASET_PAGE_URL }}
         run: |
-          yarn
+          yarn install --frozen-lockfile
           yarn build
 
       - name: Upload build folder
